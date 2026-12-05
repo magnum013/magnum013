@@ -3,8 +3,12 @@
 [![Live Scientific Portal](https://img.shields.io/badge/Portal-Projeto%20%C3%94mega%20Hub-00e5ff.svg)](https://magnum013.github.io/omega-core/)
 [![CERN/Zenodo Archive](https://img.shields.io/badge/CERN%2FZenodo-16%20Official%20DOIs-blue.svg)](https://github.com/magnum013/omega-core/blob/main/catalog/INDICE_OFICIAL_ZENODO.md)
 
-Independent researcher and principal architect of **Project Omega** (*Ocean Systems Research Division*, Guarulhos, SP, Brazil).  
-Research spanning **Optimal Transport ($W_1/W_2$)**, **Analytic Number Theory**, **Non-Markovian Enriched State Spaces**, **Covariant Gravity & Cosmology**, **Quantum Foundations**, and **Deterministic Industrial Diagnostics**.
+Independent researcher and principal architect of **Project Omega** (*Ocean Systems Research Division*, Guarulhos, SP, Brazil).
+
+### About Project Omega
+**Project Omega** is an independent open-science research program proposing a **formal expansion of classical and relativistic physics** with non-Markovian causal history ($\mathcal{E} = \mathcal{M} \times \mathcal{P}_2(\mathcal{X})$), in which **standard quantum mechanics often emerges as a formal limit** (e.g., $\hbar_\Omega \to \hbar$ as $K_{\mathrm{eff}} \to 1$, exact Born/Sorkin double-slit interference). All **16 permanent CERN/Zenodo DOIs** are backed by reproducible Python verification suites, SHA-256 manifests, and transparent disclosure of negative results and platform limits ([DOI #16](https://doi.org/10.5281/zenodo.24805677), TRL 3–4 CPython scope).
+
+* **Start here (Full Overview & 16-DOI Index):** [`magnum013/omega-core`](https://github.com/magnum013/omega-core)
 
 ---
 
