@@ -8,7 +8,7 @@ Research spanning **Optimal Transport ($W_1/W_2$)**, **Analytic Number Theory**,
 
 ---
 
-## Featured Ecosystem (6 Canonical Repositories · 16 CERN/Zenodo DOIs)
+## Research Repositories (6 Curated Repositories · 16 CERN/Zenodo DOIs)
 
 | Repository | Focus & Synchronized DOIs | Automated CI |
 |---|---|---|
