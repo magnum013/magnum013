@@ -8,6 +8,8 @@ Independent researcher and principal architect of **Project Omega** (*Ocean Syst
 ### About Project Omega
 **Project Omega** is an independent open-science research program proposing a **formal expansion of classical and relativistic physics** with non-Markovian causal history ($\mathcal{E} = \mathcal{M} \times \mathcal{P}_2(\mathcal{X})$), in which **standard quantum mechanics often emerges as a formal limit** (e.g., $\hbar_\Omega \to \hbar$ as $K_{\mathrm{eff}} \to 1$, exact Born/Sorkin double-slit interference). All **16 permanent CERN/Zenodo DOIs** are backed by reproducible Python verification suites, SHA-256 manifests, and transparent disclosure of negative results and platform limits ([DOI #16](https://doi.org/10.5281/zenodo.24805677), TRL 3–4 CPython scope).
 
+In astrophysics, this same horizon-memory mechanism addresses the **dark matter problem** directly: by deriving $a_0 = cH_0/(2\pi)$ from the cosmological horizon boundary rather than postulating unseen particle halos, Project Omega accounts for the rotation curves of **153 SPARC galaxies** without relying on particle dark matter halos ($\Delta\mathrm{BIC} = +223.84$ to $+976.91$ in favor of $\Omega$, [DOI #10](https://doi.org/10.5281/zenodo.22727763)).
+
 * **Start here (Full Overview & 16-DOI Index):** [`magnum013/omega-core`](https://github.com/magnum013/omega-core)
 
 ---
